@@ -17,6 +17,7 @@ require "leanprover-community" / "proofwidgets" @ git "v0.0.74" -- ProofWidgets 
 require "leanprover-community" / "importGraph" @ git "main"
 require "leanprover-community" / "LeanSearchClient" @ git "main"
 require "leanprover-community" / "plausible" @ git "main"
+require REPL from git "https://github.com/leanprover-community/repl.git" @ "v4.24.0"
 
 /-!
 ## Options for building mathlib
